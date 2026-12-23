@@ -50,8 +50,23 @@ export default function Home() {
 
   return <main className="app-shell">
     <header className="topbar">
-      <button className="brand" onClick={reset} aria-label="กลับหน้าหลัก"><span className="brand-mark">＋</span><span><b>School MedSafe</b><small>STUDENT HEALTH PORTAL</small></span></button>
-      <span className="demo-pill">DEMO MODE</span>
+      <button className="brand" onClick={reset} aria-label="กลับหน้าหลัก">
+        <img className="school-logo" src="/phromkhiri-school-logo.jpeg" alt="ตราโรงเรียนพรหมคีรีพิทยาคม" />
+        <span className="brand-copy">
+          <b>School MedSafe</b>
+          <small>STUDENT HEALTH PORTAL</small>
+          <strong>โรงเรียนพรหมคีรีพิทยาคม</strong>
+        </span>
+      </button>
+      <div className="topbar-right">
+        <div className="sponsor-copy">
+          <span>สนับสนุนโดย</span>
+          <b>สำนักวิชาเภสัชศาสตร์</b>
+          <strong>มหาวิทยาลัยวลัยลักษณ์</strong>
+        </div>
+        <img className="sponsor-logo" src="/walailak-pharmacy-logo.png" alt="ตราสำนักวิชาเภสัชศาสตร์ มหาวิทยาลัยวลัยลักษณ์" />
+        <span className="demo-pill">DEMO MODE</span>
+      </div>
     </header>
 
     <div className="notice"><span>ⓘ</span><span><b>ระบบสาธิต:</b> ข้อมูลยังไม่ถูกส่งไปฐานข้อมูล ห้ามกรอกข้อมูลสุขภาพจริงหรือใช้ระบบนี้เพื่อจ่ายยา</span></div>
